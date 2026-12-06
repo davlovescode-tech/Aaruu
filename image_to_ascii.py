@@ -48,7 +48,7 @@ def main():
     parser.add_argument("--width", type=int, default=100,
                         help="characters per line (default 100)")
     parser.add_argument("--invert", action="store_true",
-                        help="swap light and dark (use this on a white terminal)")
+                        help="swap light and dark (use this on a dark terminal)")
     parser.add_argument("--no-contrast", action="store_true",
                         help="skip automatic contrast boost")
     parser.add_argument("--out", help="also save the art to this text file")
