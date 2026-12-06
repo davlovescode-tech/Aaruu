@@ -5,8 +5,9 @@ A tiny playful website for Aaruu, plus the ASCII art script it grew out of.
 ## The website
 
 `index.html` is the whole site. It is a single file with no build step and no dependencies.
-It plays out like a chat: a few small random games, then a finale where a photo is drawn out of text characters.
-The photo is processed in the browser and never uploaded anywhere.
+It plays out like a chat: a few small random games, then a finale where a portrait is drawn out of text characters.
+There is no upload step. The portrait is stored inside `index.html` as a 120 x 74 grid of tone and colour values
+(search for `FACE`), not as a photo file.
 
 ### Deploy on Netlify
 
